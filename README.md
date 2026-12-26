@@ -8,6 +8,8 @@
 [![jabbawocky/proposalcraft MCP server](https://glama.ai/mcp/servers/jabbawocky/proposalcraft/badges/score.svg)](https://glama.ai/mcp/servers/jabbawocky/proposalcraft)
 [![MCPize](https://mcpize.com/badge/@moneymachine/proposalcraft-2)](https://mcpize.com/mcp/proposalcraft-2)
 [![Listed on mcpservers.org](https://img.shields.io/badge/Listed%20on-mcpservers.org-blue)](https://mcpservers.org/servers/jabbawocky/proposalcraft)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jabbawocky-proposalcraft-e278dff2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jabbawocky-proposalcraft-e278dff2)
+
 
 > **MCP server for freelancers and consultants.** Paste a client brief → get a proposal drafted in your voice from your past winning work. No templates. No generic output. Learns from what's already worked for you.
 
